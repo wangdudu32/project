@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-11-04T19:24:31+08:00",
+  "page_url": "https://v.qq.com/x/cover/mzc00200y0aavbe/w4102d123y6.html",
+  "authentication": "anonymous; no account or cookies",
+  "yt_dlp_version": "2026.10.26",
+  "manifests": [
+    {
+      "title": "一念永恒第四季_09",
+      "vid": "w4102d123y6",
+      "source_duration_s": 1257.83,
+      "preview_s": 180,
+      "login": 0,
+      "format": "hd",
+      "manifest_host": "af190eee4548c75820b18474a35dedd5.v.smtcdns.com",
+      "manifest_http_status": 200,
+      "playlist_type": "media",
+      "segments": 20,
+      "playlist_duration_s": 209.0,
+      "endlist": true,
+      "encryption_methods": [],
+      "tag_names": [
+        "#EXT-X-ENDLIST",
+        "#EXT-X-MEDIA-SEQUENCE",
+        "#EXT-X-PLAYLIST-TYPE",
+        "#EXT-X-TARGETDURATION",
+        "#EXT-X-VERSION",
+        "#EXTINF",
+        "#EXTM3U"
+      ]
+    },
+    {
+      "title": "一念永恒第四季_09",
+      "vid": "w4102d123y6",
+      "source_duration_s": 1257.83,
+      "preview_s": 180,
+      "login": 0,
+      "format": "shd",
+      "width": 1280,
+      "height": 720,
+      "manifest_host": "970b0a688dde43d0790faff89edc647b.v.smtcdns.com",
+      "manifest_http_status": 200,
+      "playlist_type": "media",
+      "segments": 20,
+      "playlist_duration_s": 209.0,
+      "endlist": true,
+      "encryption_methods": [],
+      "tag_names": [
+        "#EXT-X-ENDLIST",
+        "#EXT-X-MEDIA-SEQUENCE",
+        "#EXT-X-PLAYLIST-TYPE",
+        "#EXT-X-TARGETDURATION",
+        "#EXT-X-VERSION",
+        "#EXTINF",
+        "#EXTM3U"
+      ]
+    }
+  ],
+  "segment_samples": [
+    {
+      "sample": "first",
+      "host": "970b0a688dde43d0790faff89edc647b.v.smtcdns.com",
+      "error_type": "TimeoutError",
+      "error": "sample exceeded 20 second deadline",
+      "elapsed_seconds": 20.0
+    },
+    {
+      "sample": "last",
+      "host": "970b0a688dde43d0790faff89edc647b.v.smtcdns.com",
+      "error_type": "TimeoutError",
+      "error": "sample exceeded 20 second deadline",
+      "elapsed_seconds": 20.0
+    }
+  ],
+  "full_episode_obtained": false,
+  "mp4_generated": false,
+  "scope": "Only unauthenticated standard extractor requests for this video and returned 480P/720P HLS manifests; no logged-in non-VIP session was tested."
+}
