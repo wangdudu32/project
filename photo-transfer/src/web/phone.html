@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f6fa">
+<title>照片传输 · 手机端</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/common.js"></script><script defer src="/phone.js"></script>
+</head>
+<body>
+<div class="shell mobile">
+  <header><div class="brand"><span class="logo" data-icon="camera"></span>照片传输</div>
+    <span class="badge" id="status" role="status">等待配对</span></header>
+  <p class="error" id="error" role="alert" hidden></p>
+  <main>
+    <form id="login" class="card">
+      <div class="big-icon" data-icon="link"></div>
+      <h1>连接到电脑</h1>
+      <label class="sub" for="code">请输入电脑网页上的六位配对码</label>
+      <input type="text" inputmode="numeric" pattern="[0-9]{6}" autocomplete="off" required maxlength="6" id="code" aria-label="六位配对码" placeholder="000000">
+      <button class="primary wide" type="submit" id="connect">连接电脑<i data-icon="right"></i></button>
+    </form>
+    <section id="upload" hidden>
+      <div class="heading"><h1>发送照片</h1><span id="total"></span></div>
+      <div class="sources">
+        <button type="button" id="shoot" class="primary"><i data-icon="camera"></i>拍照</button>
+        <button type="button" id="select"><i data-icon="image"></i>从相册选</button>
+      </div>
+      <input id="camera" type="file" accept="image/*" capture="environment" hidden>
+      <input id="album" type="file" accept="image/*" multiple hidden>
+      <div class="card welcome" id="welcome">
+        <i data-icon="frame"></i>
+        <strong id="message">拍照或选择已有照片</strong>
+        <p>上传前可以裁剪、检查细节和添加备注。</p>
+      </div>
+      <section class="card" id="editor" hidden>
+        <div class="toolbar">
+          <button id="prev" class="icon" aria-label="上一张" type="button"><i data-icon="left"></i></button>
+          <strong id="position"></strong>
+          <button id="next" class="icon" aria-label="下一张" type="button"><i data-icon="right"></i></button>
+          <button id="drop" class="subtle" type="button">移除</button>
+        </div>
+        <div class="stage" id="stage">
+          <div class="canvas" id="canvas">
+            <img id="preview" alt="待上传图片" draggable="false">
+            <div id="box" hidden>
+              <b data-handle="nw"></b><b data-handle="ne"></b>
+              <b data-handle="sw"></b><b data-handle="se"></b>
+            </div>
+          </div>
+        </div>
+        <div class="toolbar" id="cropBar">
+          <button type="button" id="crop"><i data-icon="crop"></i>裁剪</button>
+          <button type="button" id="reset" class="quiet" hidden>恢复整张</button>
+          <span class="detail" id="resolution"></span>
+        </div>
+        <p id="hint" hidden>拖动四角调整范围，拖动中间移动选框。只发送框内内容。</p>
+        <label for="note">照片备注 <span class="detail">选填，每张单独保存</span></label>
+        <textarea rows="2" id="note" placeholder="例如，审核页右侧的表头" maxlength="180"></textarea>
+        <button type="button" class="wide primary" id="send"><i data-icon="upload"></i><span id="sendLabel">确认上传</span></button>
+        <progress id="progress" value="0" max="1" hidden></progress>
+      </section>
+    </section>
+  </main>
+  <footer><i data-icon="shield"></i><span>请使用可信 Wi-Fi。HTTP 传输未加密，仅发送允许分享的照片，留意裁掉敏感信息。</span></footer>
+</div>
+</body>
+</html>

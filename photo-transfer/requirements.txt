@@ -1,0 +1,2 @@
+Pillow==13.0.0; python_version >= "3.11"
+Pillow>=10.4,<13; python_version == "3.10"
