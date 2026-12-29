@@ -1,0 +1,89 @@
+<hierarchy>
+  <node package="com.dianping.v1" class="androidx.recyclerview.widget.RecyclerView" bounds="[0,100][1080,2400]">
+    <node bounds="[0,100][1080,220]">
+      <node package="com.dianping.v1" class="android.widget.ScrollView" bounds="[0,100][880,220]">
+        <node text="全部" bounds="[30,120][114,192]"/>
+        <node text="最新" bounds="[150,120][240,192]"/>
+        <node clickable="true">
+          <node text="差评" bounds="[310,120][395,192]"/>
+          <node text="3"/>
+        </node>
+        <node clickable="true" bounds="[500,120][620,192]">
+          <node text="中评" bounds="[500,120][585,192]"/>
+          <node text="2"/>
+        </node>
+      </node>
+      <node text="筛选"/>
+    </node>
+    <node bounds="[0,220][1080,450]">
+      <node clickable="true">
+        <node>
+          <node><node class="android.widget.TextView" text="作者甲" content-desc="用户昵称作者甲"/></node>
+          <node><node class="android.widget.TextView" text="2024年6月29日" content-desc="正文"/></node>
+        </node>
+        <node><node class="android.widget.TextView" text="一般"/></node>
+      </node>
+    </node>
+    <node bounds="[0,450][1080,880]">
+      <node clickable="true">
+        <node>
+          <node class="android.widget.TextView" text="项目：洗澡" content-desc="正文"/>
+          <node><node class="android.widget.TextView" text="服务一般。" content-desc="正文" bounds="[72,552][480,612]"/></node>
+        </node>
+        <node clickable="true" content-desc="评论按钮"><node text="评论"/></node>
+      </node>
+    </node>
+    <node bounds="[0,880][1080,1030]">
+      <node clickable="true">
+        <node clickable="true">
+          <node class="android.widget.TextView" text="示例店(商家): 很抱歉让您久等。" content-desc="正文"/>
+        </node>
+      </node>
+    </node>
+    <node bounds="[0,1030][1080,1150]">
+      <node clickable="true">
+        <node class="android.widget.TextView" text="3天后追评" content-desc="用户追评"/>
+        <node><node class="android.widget.TextView" text="作者甲" content-desc="用户昵称作者甲"/></node>
+        <node class="android.widget.TextView" text="追评正文" content-desc="正文"/>
+      </node>
+    </node>
+    <node bounds="[0,1150][1080,1410]">
+      <node clickable="true">
+        <node>
+          <node><node class="android.widget.TextView" text="匿名用户" content-desc="用户昵称匿名用户"/></node>
+          <node><node class="android.widget.TextView" text="6月6日" content-desc="正文"/></node>
+        </node>
+        <node><node class="android.widget.TextView" text="还可以"/></node>
+      </node>
+    </node>
+    <node bounds="[0,1410][1080,1800]">
+      <node clickable="true">
+        <node>
+          <node class="android.widget.TextView" text="本次体验" content-desc="正文"/>
+          <node content-desc="正文1">
+            <node class="android.widget.TextView" text="等了半小时才接待，最后…" content-desc="正文" bounds="[72,1480][1008,1650]"/>
+            <node><node class="android.widget.TextView" text="全文" content-desc="正文" bounds="[880,1600][970,1650]"/></node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node bounds="[0,1800][1080,1920]">
+      <node class="android.widget.TextView" text="看完啦~ 继续上滑可查看「全部评价」"/>
+    </node>
+    <node bounds="[0,1920][1080,2150]">
+      <node clickable="true">
+        <node>
+          <node><node class="android.widget.TextView" text="全部页作者" content-desc="用户昵称全部页作者"/></node>
+          <node><node class="android.widget.TextView" text="11月1日" content-desc="正文"/></node>
+        </node>
+      </node>
+    </node>
+    <node bounds="[0,2150][1080,2390]">
+      <node clickable="true">
+        <node class="android.widget.TextView" text="滑到底后出现的其他评论" content-desc="正文" bounds="[72,2250][980,2300]"/>
+      </node>
+    </node>
+  </node>
+  <node class="android.widget.TextView" text="播放"/>
+  <node class="android.widget.TextView" text="友善评论，说点儿好听的"/>
+</hierarchy>

@@ -1,0 +1,31 @@
+# 本地开发环境
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+*.log
+
+# 名单只公开虚构示例。其他名单请放在项目根目录或 tasks/ 下。
+/*.txt
+!/requirements*.txt
+!/task.example.txt
+/tasks/
+
+# 评论、断点、设备页面和本地调试文件
+/output/
+*.json
+*.jsonl
+*.xml
+!/tests/fixtures/*.xml
+*.lock
+*.tmp
+*.采集中.*
+.batch/
+
+# 早期实现草稿，仅留在本机
+/docs/superpowers/
